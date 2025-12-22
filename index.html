@@ -1,23 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-	<meta charset="UTF-8">
-	<title>GRADUATION COUNTDOWN</title>
-	<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <title>MWANSA'S GRADUATION COUNTDOWN</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1><i class="fas fa-graduation-cap"></i> MWANSA'S GRADUATION COUNTDOWN</h1>
+            <p class="subtitle">Counting down to your special day at ZCAS University!</p>
+        </div>
+        
+        <!-- Countdown Timer -->
+        <div class="countdown-section">
+            <div class="countdown-numbers">
+                <div class="time-block">
+                    <span class="time-value" id="days">00</span>
+                    <span class="time-label">DAYS</span>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-block">
+                    <span class="time-value" id="hours">00</span>
+                    <span class="time-label">HOURS</span>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-block">
+                    <span class="time-value" id="minutes">00</span>
+                    <span class="time-label">MINUTES</span>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-block">
+                    <span class="time-value" id="seconds">00</span>
+                    <span class="time-label">SECONDS</span>
+                </div>
+            </div>
+        </div>
 
-	<div class="container">
-		<h1>MWANSA'S GRADUATION COUNTDOWN</h1>
+        <!-- Event Details -->
+        <div class="event-details">
+            <div class="detail-item">
+                <i class="fas fa-calendar-alt"></i>
+                <p class="event-date">September 18, 2026 at 9:00 AM</p>
+            </div>
+            <div class="detail-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <p class="event-location">
+                    <a href="https://www.zcas.edu.zm" target="_blank" class="venue-link">
+                        ZCAS UNIVERSITY
+                    </a>
+                </p>
+            </div>
+            <div class="detail-item">
+                <i class="fas fa-user-graduate"></i>
+                <p class="event-graduate">Mwansa - Class of 2026</p>
+            </div>
+        </div>
+        
+        <!-- Personal Message -->
+        <div class="message-box">
+            <div class="message-icon">
+                <i class="fas fa-heart"></i>
+            </div>
+            <div class="message-content">
+                <p class="message-text">
+                    I am proud of how far you have come and I will continue to support you. 
+                    Congratulations Mwansa!
+                </p>
+                <p class="message-signature">With love ❤️</p>
+            </div>
+        </div>
 
+        <!-- Share Website Section -->
+        <div class="share-section">
+            <h3><i class="fas fa-share-alt"></i> Share This Countdown</h3>
+            <p class="share-description">Share with friends and family!</p>
+            
+            <!-- Main Share Button -->
+            <button class="share-button" onclick="shareWebsite()">
+                <i class="fas fa-share"></i> SHARE LINK
+            </button>
+            
+            <!-- Website URL to Copy -->
+            <div class="website-link-box">
+                <input type="text" id="website-url" readonly value="Loading...">
+                <button onclick="copyWebsiteUrl()" class="copy-btn">
+                    <i class="fas fa-copy"></i> Copy
+                </button>
+            </div>
+            <p id="copy-message" class="copy-message"></p>
+            
+            <!-- Social Media Quick Share -->
+            <div class="social-share">
+                <p>Share directly to:</p>
+                <div class="social-icons">
+                    <a href="#" onclick="shareOnWhatsApp()" class="social-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" onclick="shareOnFacebook()" class="social-icon facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" onclick="shareOnTwitter()" class="social-icon twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" onclick="shareByEmail()" class="social-icon email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
 
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button class="btn calendar-btn">
+                <i class="far fa-calendar-plus"></i> ADD TO CALENDAR
+            </button>
+            <button class="btn reminder-btn">
+                <i class="far fa-bell"></i> SET REMINDER
+            </button>
+            <button class="btn share-btn" onclick="shareWebsite()">
+                <i class="fas fa-share-alt"></i> SHARE
+            </button>
+        </div>
+    </div>
 
-		<p id="countdown"></p>
-	</div>
-
-	<script src="js/script.js"></script>
+    <script src="js/script.js"></script>
 </body>
-
 </html>
